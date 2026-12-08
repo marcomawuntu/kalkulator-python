@@ -33,16 +33,18 @@ python main.py
 
 
 kalkulator-python/
-├── main.py        # [fungsi file]
-├── fitur-tambahkurang.py   # [fungsi file]
-├── fitur-kalibagi.py   # [fungsi file]
+├── main.py                 # main / utama
+├── fitur-tambahkurang.py   # file isi code tambah kurang
+├── fitur-kalibagi.py       # file isi code kali bagi 
 ├── requirements.txt
-├── README.md
+├── README.md               # file dokumentasi program
 
 
 ## Tim Pengembang
 
-| Nama | NIM | Peran |
-|------|-----|-------|
-| [Nama 1] | [NIM] | [Peran] |
-| [Nama 2] | [NIM] | [Peran] |
+|              Nama             |      NIM     |       Peran        |
+|-------------------------------|--------------|--------------------|
+|      Marco Rafael Mawuntu     | 260211060050 | Project Maintainer |
+| Chris Immanuel Putra Karminto | 260211060087 |     Collaborator   |
+|     Jeremi Manfred Tandaju    | 260211060029 |     Collaborator   |
+|    Imanuel Ferely Sembung     | 260211060093 |     Collaborator   |
