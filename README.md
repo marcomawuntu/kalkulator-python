@@ -11,7 +11,7 @@ Ini adalah projek yang kami sekelompok buat untuk Tugas Pengenalan Pemrograman y
 - Fitur Pengurangan Angka
 - Fitur Pembagian Angka
 - Fitur Pengkalian Angka
-- Ftur Penambahan Angka
+- Fitur Penambahan Angka
 
 ## Prasyarat
 
