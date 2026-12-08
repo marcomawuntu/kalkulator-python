@@ -20,7 +20,7 @@ Ini adalah projek yang kami sekelompok buat untuk Tugas Pengenalan Pemrograman y
 - Library: [nama-library] (mis. pip install -r requirements.txt)
 
 
-- ## Cara Menjalankan
+## Cara Menjalankan
 
 bash
 git clone https://github.com/marcomawuntu/kalkulator-python.git
@@ -29,3 +29,20 @@ pip install -r requirements.txt
 python main.py
 
 
+## Struktur Proyek
+
+
+kalkulator-python/
+├── main.py        # [fungsi file]
+├── fitur-tambahkurang.py   # [fungsi file]
+├── fitur-kalibagi.py   # [fungsi file]
+├── requirements.txt
+├── README.md
+
+
+## Tim Pengembang
+
+| Nama | NIM | Peran |
+|------|-----|-------|
+| [Nama 1] | [NIM] | [Peran] |
+| [Nama 2] | [NIM] | [Peran] |
